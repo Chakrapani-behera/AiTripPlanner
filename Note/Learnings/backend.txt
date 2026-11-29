@@ -1,0 +1,64 @@
+JSON Supports These Types
+
+✅ string
+✅ number
+✅ boolean
+✅ array
+✅ object
+✅ null
+
+BUT:
+❌ Date type does NOT exist in JSON.
+🔥 Example
+
+Frontend:
+
+{
+   budget:45000
+}
+
+Backend receives:
+
+budget // number
+
+GOOD ✅
+
+But Date Problem
+
+Frontend:
+
+{
+   startDate:new Date()
+}
+
+JSON converts automatically to:
+
+"2026-06-10T00:00:00.000Z"
+
+which is:
+
+string
+🚀 Another Important Reality
+
+Frontend cannot be trusted.
+
+Anyone can send request using:
+
+Postman
+curl
+hacked frontend
+custom script
+Example
+
+Even if frontend sends:
+
+budget:Number(value)
+
+attacker can still send:
+
+{
+   "budget":"hacked"
+}
+So Backend MUST Validate
+
+Always.

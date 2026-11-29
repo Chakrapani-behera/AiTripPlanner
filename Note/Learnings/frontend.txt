@@ -1,0 +1,86 @@
+In Next.js/React frontend:
+
+✅ YES, you SHOULD convert some values to proper types in frontend too.
+
+BUT:
+
+❌ TypeScript types alone do NOT convert runtime values.
+
+This is the important confusion.
+
+🧠 Example Confusion
+
+You may think:
+
+const [budget,setBudget] =
+   useState<number>(0)
+
+means:
+
+budget becomes number automatically
+
+❌ NO.
+
+TypeScript only checks during development.
+
+It does NOT transform runtime values.
+
+🚀 Example
+
+Input field:
+
+<input
+   type="number"
+   onChange={(e)=>setBudget(e.target.value)}
+/>
+⚠️ Problem
+e.target.value
+
+ALWAYS returns:
+
+string
+
+even for:
+
+<input type="number" />
+❌ So This Causes Error
+
+Because:
+
+string → assigned to number state
+✅ Correct Frontend Conversion
+onChange={(e)=>
+   setBudget(Number(e.target.value))
+}
+
+Now:
+
+budget is actual number
+🧠 Same for Travelers
+setTravelers(Number(e.target.value))
+🚀 What About Dates?
+
+Input:
+
+<input type="date" />
+
+returns:
+
+string
+
+Example:
+
+"2026-06-10"
+Should Frontend Convert to Date?
+
+For YOUR project:
+
+❌ not necessary in frontend.
+
+Keeping as string is perfectly fine.
+
+Because:
+
+HTML date input already gives standard format
+easier for forms
+backend will convert anyway

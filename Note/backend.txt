@@ -1,0 +1,50 @@
+AI Trip Planner: Full Advanced Version (with all complex features)
+This version includes:
+🔥 AI Features
+AI day-wise itinerary generator
+AI budget estimation
+AI best travel mode recommendation
+AI hotel & restaurant suggestions
+AI convert itinerary to PDF
+AI safety + weather-based advice
+AI re-plan button (“Too expensive → Make cheaper”)
+🌍 Maps & Geo Features
+Google Maps integration
+Show attractions on the map
+Live distance calculation
+Route builder (auto via Google Directions API)
+Nearby places search
+📅 User Features
+Signup / Login
+Save itineraries
+See past trips
+Download trip plan as PDF
+Share itinerary link
+Multi-city trip support
+Trip cost breakdown by category
+🌦️ APIs Integration
+Weather API
+Google Places API
+Google Maps API
+Hotel search API
+Currency conversion API
+📱 Frontend Features
+Fully responsive UI (React + Tailwind)
+Calendar selection
+Budget slider
+Multiple traveler support
+Search bar with autocomplete (places API)
+Infinite scroll for attractions
+Image gallery for each place
+🗄️ Backend Features
+JWT authentication
+MongoDB storing users + trips
+Caching responses (Redis optional)
+Rate limiting
+AI request logs
+Admin panel (optional)
+☁️ Deployment
+Frontend → Vercel
+Backend → Render / Railway
+MongoDB Atlas
+API keys in .env with secure config
